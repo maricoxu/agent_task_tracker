@@ -1,0 +1,12 @@
+{
+    "name": "task-tracker",
+    "version": "1.0.0",
+    "description": "System Optimizer 2.0 Task Tracker MCP Module",
+    "main": "src/index.js",
+    "scripts": {
+        "test": "node tests/test.js"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.27.1"
+    }
+}
